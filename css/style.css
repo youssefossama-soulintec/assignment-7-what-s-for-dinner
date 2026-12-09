@@ -1,0 +1,315 @@
+body {
+    font-family: 'Poppins', sans-serif;
+
+}
+
+.bg-cream {
+    background-color: #FFFBF5;
+}
+
+.text-slate-dark {
+    color: #1E293B;
+}
+
+.text-orange-brand {
+    color: #FF5100;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(135deg, #FF5E3A, #FF2A68);
+}
+
+.small-subtitle {
+    font-size: 0.78rem;
+}
+
+.navbar .nav-link {
+    color: #64748B;
+    font-weight: 500;
+    font-size: 0.92rem;
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link.show {
+    color: #FF5100;
+}
+
+.navbar .dropdown-toggle::after {
+    display: none;
+}
+
+.dropdown-item:active {
+    background-color: #FF5100;
+}
+
+.user-avatar {
+    width: 38px;
+    height: 38px;
+    border: 2px solid #FF5100;
+}
+
+.recipe-card {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+}
+
+.image-wrapper {
+    min-height: 580px;
+}
+
+.rating-badge {
+    top: 20px;
+    left: 20px;
+    font-size: 0.85rem;
+}
+
+.stats-overlay {
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+}
+
+.stat-label {
+    font-size: 0.72rem;
+}
+
+.stat-value {
+    font-size: 0.88rem;
+}
+
+.badge-difficulty {
+    background-color: #DCFCE7;
+    color: #16A34A;
+    font-size: 0.78rem;
+}
+
+.badge-category {
+    background-color: #DBEAFE;
+    color: #2563EB;
+    font-size: 0.78rem;
+}
+
+.recipe-desc {
+    font-size: 0.92rem;
+}
+
+.action-square-btn {
+    width: 42px;
+    height: 42px;
+    background-color: #FFF2EB;
+    color: #FF5100;
+    transition: all 0.2s ease;
+}
+
+.action-square-btn:hover {
+    background-color: #ffd6a7;
+    color: #FF5100;
+}
+
+.recipe-tabs .nav-link {
+    color: #64748B;
+    font-size: 0.9rem;
+    border: none;
+    border-bottom: 2px solid transparent;
+}
+
+
+.recipe-tabs .nav-link.active {
+    color: #FF5100;
+    border-bottom: 2px solid #FF5100;
+}
+
+
+.prep-alert {
+    background-color: #FEF2F2;
+    border: 0;
+    border-left: 4px solid #EF4444;
+    color: #DC2626;
+}
+
+.prep-alert i {
+    color: #EF4444;
+}
+
+.prep-alert .alert-heading {
+    color: #991B1B;
+    font-size: 0.9rem;
+}
+
+.prep-alert p {
+    font-size: 0.8rem;
+}
+
+.ingredients-container {
+    background-color: #FFFBF2;
+}
+
+.ingredient-number {
+    width: 24px;
+    height: 24px;
+    background-color: #FF5100;
+    font-size: 0.75rem;
+}
+
+.ingredient-text {
+    font-size: 0.92rem;
+}
+
+.tab-scroll-area {
+    max-height: none;
+}
+
+.step-badge {
+    width: 28px;
+    height: 28px;
+    background-color: #FF5100;
+    font-size: 0.85rem;
+}
+
+.step-text {
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.nutrition-box {
+    background-color: #F8FAFC;
+}
+
+.nutrition-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 0.95rem;
+}
+
+.nut-calories { background-color: #FFEDD5; color: #F97316; }
+.nut-protein  { background-color: #DBEAFE; color: #2563EB; }
+.nut-carbs    { background-color: #FEF3C7; color: #D97706; }
+.nut-fat      { background-color: #FEE2E2; color: #DC2626; }
+.nut-fiber    { background-color: #DCFCE7; color: #16A34A; }
+.nut-sodium   { background-color: #FCE7F3; color: #DB2777; }
+
+.nutrition-value {
+    font-size: 1rem;
+}
+
+.nutrition-label {
+    font-size: 0.78rem;
+}
+
+.tip-box {
+    background-color: #FFFBEB;
+    border-left: 4px solid #F59E0B;
+}
+
+.tip-text {
+    font-size: 0.9rem;
+}
+
+.btn-try-recipe {
+    background: linear-gradient(90deg, #FF5E00, #FF2E00);
+    font-size: 0.95rem;
+    box-shadow: 0 6px 15px rgba(255, 69, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-try-recipe:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 69, 0, 0.35);
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 10px;
+}
+
+.details-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #FFD3C7 transparent;
+}
+
+.details-scroll::-webkit-scrollbar-thumb {
+    background: #FFD3C7;
+}
+
+@media (min-width: 992px) {
+    .recipe-card {
+        height: 700px;
+    }
+
+    .recipe-row,
+    .recipe-row > [class*="col-"] {
+        height: 100%;
+    }
+
+    .image-wrapper {
+        min-height: 0;
+    }
+
+    .details-col {
+        min-height: 0;
+    }
+
+    .details-scroll {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-y: auto;
+    }
+}
+
+@media (min-width: 768px) {
+    .navbar .nav-icon-link {
+        font-size: 1.2rem;
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+.recipe-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+}
+
+.recipe-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.recipe-tabs .nav-item {
+    flex: 0 0 auto;
+}
+
+.recipe-tabs .nav-link {
+    white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+    .recipe-tabs {
+        justify-content: flex-start !important;
+    }
+
+    .recipe-tabs .nav-link {
+        font-size: 0.82rem;
+        padding-left: 0.6rem !important;
+        padding-right: 0.6rem !important;
+        margin-right: 0 !important;
+    }
+}
+
+.recipe-tabs .nav-link,
+.nutrition-box,
+.user-avatar,
+.ingredient-number {
+    transition: all 0.2s ease;
+}
